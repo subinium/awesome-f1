@@ -152,6 +152,7 @@
 - [x1z.net](https://x1z.net/) - Searchable index of the F1 TV archive with race ratings and session links.
 - [Formula1Points.com](https://www.formula1points.com/) - Compare drivers across different points systems. Head-to-head stats and alternative scoring scenarios.
 - [4mula1stats.com](https://www.4mula1stats.com/) - F1 results, statistics, and charts since 1950 with driver comparison tools.
+- [nitropex](https://nitropex.es/) - Spanish-language F1 statistics since 1950: race results, driver and team profiles, circuits and records. Data from F1DB (CC BY 4.0) and the Jolpica API.
 
 ### Official and Reference
 
