@@ -332,6 +332,7 @@ Alpine and Ferrari link to their official brand-wide YouTube channels, which als
 - [Race Monitor API](https://www.race-monitor.com/Home/API) - Generic race timing API covering grassroots through pro events.
 - [Motor Sport Magazine Database](https://www.motorsportmagazine.com/database/) - Nearly every motorsport race since 1894. Drivers, teams, circuits, championships.
 - [DriverDB](https://www.driverdb.com/) - Career statistics for 70,000+ drivers across all levels of motorsport with Elo-style ranking.
+- [RacerDB](https://racer-db.com/) - Career results for 41,000+ real-world drivers across 141 series, from Formula 1 to club racing, with one Elo-style rating recomputed weekly. Free to browse; no public API.
 
 ### Seed Metadata
 
