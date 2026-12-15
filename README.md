@@ -105,6 +105,7 @@
 - [Apify F1 Data Extractor](https://apify.com/richard.biros/f1-data-extractor) - Scrapes formula1.com for race, qualifying, practice, and pit stop data from 1950-present. Clean JSON output.
 - [Vroom TV](https://github.com/NoahFetz/F1AppleTV) - Unofficial F1 TV client for Apple TV and Mac with multiview and synchronized playback. Requires tvOS/macOS 26 or later and an F1 TV account with access to the selected content.
 - [BoxBox](https://github.com/BrightDV/BoxBox) - Unofficial F1 and Formula E app with news, schedules, standings, and offline access. Its official live-timing WebView is off by default; leave it disabled because it uses shared-account credentials and weak session-cookie settings.
+- [Pitbeat next-race widget](https://pitbeat.com/embed) - Free embeddable card with the next Grand Prix and a countdown in the viewer's time zone. Light and dark themes.
 
 ### Dashboards and Analytics
 
@@ -129,6 +130,7 @@
 ### Calendar
 
 - [F1 Calendar](https://github.com/sportstimes/f1) - Open-source Next.js F1 calendar app with email reminders and web push. Live at [f1calendar.com](https://f1calendar.com).
+- [Pitbeat F1 calendar](https://pitbeat.com/calendar) - Subscribable 2027 calendar (.ics, every session or races and qualifying only) with start times from the official timetable. Works in Google, Apple, and Outlook calendars.
 
 ### Fantasy F1
 
