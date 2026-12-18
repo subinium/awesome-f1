@@ -105,6 +105,7 @@
 - [Apify F1 Data Extractor](https://apify.com/richard.biros/f1-data-extractor) - Scrapes formula1.com for race, qualifying, practice, and pit stop data from 1950-present. Clean JSON output.
 - [Vroom TV](https://github.com/NoahFetz/F1AppleTV) - Unofficial F1 TV client for Apple TV and Mac with multiview and synchronized playback. Requires tvOS/macOS 26 or later and an F1 TV account with access to the selected content.
 - [BoxBox](https://github.com/BrightDV/BoxBox) - Unofficial F1 and Formula E app with news, schedules, standings, and offline access. Its official live-timing WebView is off by default; leave it disabled because it uses shared-account credentials and weak session-cookie settings.
+- [PlayRacers](https://playracers.games/en) - Free daily F1 mini-games (guess the driver, circuit, grid and more) plus a GP blog, built on F1DB data; no sign-up.
 
 ### Dashboards and Analytics
 
