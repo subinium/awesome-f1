@@ -129,6 +129,7 @@
 ### Calendar
 
 - [F1 Calendar](https://github.com/sportstimes/f1) - Open-source Next.js F1 calendar app with email reminders and web push. Live at [f1calendar.com](https://f1calendar.com).
+- [F1 Timer](https://www.f1timer.com) - Session times and a countdown for every practice, qualifying, sprint, and race, in local time and UTC. Session times, results status, and standings come from Jolpica; weather from Open-Meteo. Not live timing. Unofficial, not associated with Formula 1.
 
 ### Fantasy F1
 
