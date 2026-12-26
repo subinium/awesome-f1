@@ -97,6 +97,7 @@
 
 - [undercut-f1](https://github.com/JustAman62/undercut-f1) - TUI timing app with broadcast delay, replay, and local radio transcription. Protected feeds require an F1 TV login; session tokens are stored in plaintext locally. Protect that local configuration and keep the optional unauthenticated network API disabled on untrusted networks.
 - [MultiViewer for F1](https://multiviewer.app) - Desktop app for synced live timing, mini sectors, and speeds. Requires F1 TV subscription.
+- [Pit Wall Live](https://pitwalllive.com) - Free live timing in the browser with TV broadcast sync, spoiler-free replays, a 3D track map and watch parties. Uses OpenF1 data.
 
 ### Tools and Apps
 
