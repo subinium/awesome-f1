@@ -118,6 +118,7 @@
 - [Formula-Timer](https://formula-timer.com/) - Live timing and analytics with lap time breakdowns, performance insights, and circuit guide.
 - [F1 Tempo](https://www.f1-tempo.com/) - Explore and compare F1 lap times and telemetry for journalists, analysts, and enthusiasts.
 - [Formula Live Pulse](https://www.f1livepulse.com/) - Live timing with telemetry charts, 3D track map, AI assistant, and team radio. Covers F1, F2, F3, and F1 Academy.
+- [F1 Dashboard](https://f1-dashboard-taupe.vercel.app) - Multi-season (2021–2026) F1 analytics dashboard with standings progression, driver and constructor head-to-heads, circuit maps with weather, and OpenF1 tyre strategy and lap telemetry. Open source (MIT) on [GitHub](https://github.com/alphanorton/f1-dashboard).
 
 **Open source:**
 
