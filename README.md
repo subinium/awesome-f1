@@ -117,7 +117,9 @@
 - [F1pace](https://f1pace.com/) - In-depth F1 data analysis and visualization.
 - [Formula-Timer](https://formula-timer.com/) - Live timing and analytics with lap time breakdowns, performance insights, and circuit guide.
 - [F1 Tempo](https://www.f1-tempo.com/) - Explore and compare F1 lap times and telemetry for journalists, analysts, and enthusiasts.
-- [Formula Live Pulse](https://www.f1livepulse.com/) - Live timing with telemetry charts, 3D track map, AI assistant, and team radio. Covers F1, F2, F3, and F1 Academy.
+- [Formula Live Pulse](https://www.f1livepulse.com/) - Live timing with telemetry charts, 3D track map, AI assistant, and team radio. 
+Covers F1, F2, F3, and F1 Academy.
+- [Raceweek](https://raceweek.org/en/) - Results, standings, and driver, team, and circuit statistics for every season since 1950, plus an OpenF1-based race page with a track map and recorded sample.
 
 **Open source:**
 
