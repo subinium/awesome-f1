@@ -305,6 +305,8 @@ Alpine and Ferrari link to their official brand-wide YouTube channels, which als
   - [MoTeC i2](https://www.motec.com.au/i2/i2downloads/) - Professional telemetry analysis from real-world motorsport. i2 Standard is free.
   - [Grafana Simracing Telemetry](https://github.com/alexanderzobnin/grafana-simracing-telemetry) - Grafana data source plugin for visualizing telemetry from ACC and iRacing.
   - [RaceLab](https://racelab.app/) - Commercial overlay app with free tier for iRacing, ACC, rF2, LMU, AMS2, F1.
+  - [AzRaceHub](https://azracehub.com/) - Commercial overlay app with a 3-day free trial for iRacing, LMU, and RaceRoom, on screen, in VR, and in OBS.
+  - [AzDashboard](https://azracehub.com/azdashboard/) - Free SimHub plugin with replica car dashes for wheel screens in iRacing and LMU, plus LED and Stream Deck profiles.
 - **iRacing**
   - [pyirsdk](https://github.com/kutu/pyirsdk) - Python 3 iRacing SDK for live telemetry, session data, and broadcast commands.
   - [iracingdataapi](https://github.com/jasondilworth56/iracingdataapi) - Python wrapper for iRacing's /data API with OAuth access-token support and rate-limit tracking.
