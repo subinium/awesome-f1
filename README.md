@@ -141,6 +141,7 @@
 - [fastest-lap](https://github.com/juanmanzanero/fastest-lap) - Vehicle dynamics simulator for optimal lap-time simulation with 3DOF/6DOF models (C++/Python).
 - [TUMFTM/global_racetrajectory_optimization](https://github.com/TUMFTM/global_racetrajectory_optimization) - Minimum curvature and minimum time racing line generation from TU Munich. Published research.
 - [TUMFTM/race-simulation](https://github.com/TUMFTM/race-simulation) - Lap-wise race simulation for pit stop strategy with reinforcement learning and Monte Carlo analysis.
+- [Sunfish Labs Suspension Tools](https://sunfish-labs.com/tools) - Free browser calculators for roll center, spring rate, and weight transfer, no account needed. Simplified steady-state models; the roll center tool covers symmetric double-wishbone suspensions in front view.
 
 ### Historical and Statistics
 
